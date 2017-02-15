@@ -1,0 +1,6 @@
+[mtk03070@mtkslt210 lab]$cat io.sh
+#!/bin/bash
+sum=0
+for i in `seq 1 5000`;do
+  dd if=/dev/zero of=file${i}  bs=1k count=4 &>/dev/null
+done
