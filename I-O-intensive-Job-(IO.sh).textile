@@ -4,3 +4,18 @@ sum=0
 for i in `seq 1 5000`;do
   dd if=/dev/zero of=file${i}  bs=1k count=4 &>/dev/null
 done
+
+NFS Storage (/proj/mtk03070/lab)
+[mtk03070@mtkslt210 lab]$time ./io.sh
+
+real    0m11.324s
+user    0m0.327s
+sys     0m3.810s
+
+Local Disk (/tmp/lab)
+[mtk03070@mtkslt210 lab]$time ./io.sh
+
+real    0m3.345s
+user    0m0.256s
+sys     0m3.266s
+
