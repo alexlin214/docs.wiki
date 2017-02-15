@@ -1,0 +1,27 @@
+CPU intensive Job
+
+#!/bin/bash
+sum=0
+for i in `seq 1 1000000 `;do
+  sum=$[$sum+$i]
+done
+echo $sum
+
+NFS Storage (/proj/mtk03070/lab)
+[mtk03070@mtkslt210 lab]$time ./cpu.sh
+500000500000
+
+real    0m3.715s
+user    0m3.244s
+sys     0m0.487s
+
+Local Disk (/tmp/lab)
+[mtk03070@mtkslt210 lab]$time ./cpu.sh
+500000500000
+
+real    0m4.167s
+user    0m3.770s
+sys     0m0.349s
+
+
+
